@@ -17,4 +17,4 @@ for estado, veces in temperaturas.items():
     if veces >= 3:
         print(f'Estado Critico: {estado} ocurrio {veces} veces')
     else:
-        print(f'Estado normal: {estado} ocurrio {veces} veces')
+        print(f'Estado normal: {estado} ocurrio {veces} veces') 
