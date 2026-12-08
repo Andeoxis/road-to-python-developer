@@ -6,8 +6,6 @@ print(type(notas))
 print(type(dic_de_notas))
 
 for nota in notas:
-    if nota >= 6:
-        print(f'aprobado {nota}')
-    else:
-        print(f'repobado con {nota}')
+    if nota >= 6 and nota in dic_de_notas:
+        
     
