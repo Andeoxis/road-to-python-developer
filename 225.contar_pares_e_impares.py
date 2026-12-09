@@ -12,3 +12,4 @@ for numero in numeros:
 
 print(f"pares: {conteo['pares']}")
 print(f"impares: {conteo['impares']}")
+print(type(conteo))
