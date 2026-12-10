@@ -7,7 +7,7 @@ conteo['calor'] = 0
 for temperatura in lista_de_temperaturas_en_grados:
     if temperatura < 15:
         conteo['frio'] = conteo['frio'] + 1
-    elif 15 <= temperatura >= 25:
+    elif 15 <= temperatura <= 25:
         conteo['templado'] = conteo['templado'] + 1
     else:
         conteo['calor'] = conteo['calor'] + 1
