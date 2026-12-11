@@ -7,5 +7,4 @@ for nombre in lista:
         contador[inicial] = 1
     else:
         contador[inicial] = contador[inicial] + 1
-
 print(contador)
