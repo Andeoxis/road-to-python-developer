@@ -1,30 +1,28 @@
-libros = [
-    {"titulo": "Python fácil", "autor": "Ana", "prestado": False},
-    {"titulo": "Hacking ético", "autor": "Luis", "prestado": True},
-    {"titulo": "Blender 3D", "autor": "Maria", "prestado": False},
+contactos = [
+    {"nombre": "Ana", "telefono": "77712345", "ciudad": "Cochabamba"},
+    {"nombre": "Luis", "telefono": "77767890", "ciudad": "La Paz"},
+    {"nombre": "Pedro", "telefono": "77711122", "ciudad": "Santa Cruz"},
 ]
 
-print("=== BIBLIOTECA ===")
-for libro in libros:
-    estado = "Prestado" if libro["prestado"] else "Disponible"
-    print(f"{libro['titulo']} - {libro['autor']} - {estado}")
+print("=== AGENDA ===")
+for c in contactos:
+    print(f"{c['nombre']} - {c['telefono']} - {c['ciudad']}")
 
-titulo = input("\nNuevo libro: ")
-autor = input("Autor: ")
-libros.append({"titulo": titulo, "autor": autor, "prestado": False})
+nombre = input("\nNuevo contacto: ")
+telefono = input("Teléfono: ")
+ciudad = input("Ciudad: ")
+contactos.append({"nombre": nombre, "telefono": telefono, "ciudad": ciudad})
 
-prestar = input("\n¿Qué libro quieres prestar? ")
-for libro in libros:
-    if libro["titulo"].lower() == prestar.lower():
-        if not libro["prestado"]:
-            libro["prestado"] = True
-            print(f"Prestaste: {libro['titulo']}")
-        else:
-            print("Ya estaba prestado")
+buscar = input("\nBuscar por nombre: ")
+encontrado = False
+for c in contactos:
+    if c["nombre"].lower() == buscar.lower():
+        print(f"Encontrado: {c['telefono']} - {c['ciudad']}")
+        encontrado = True
         break
-else:
-    print("Ese libro no existe")
+if not encontrado:
+    print("No está en la agenda")
 
-disponibles = [l["titulo"] for l in libros if not l["prestado"]]
-print(f"\nDisponibles: {disponibles}")
-print(f"Total libros: {len(libros)}")
+print(f"\nTotal contactos: {len(contactos)}")
+ciudades = [c["ciudad"] for c in contactos]
+print(f"Ciudades: {ciudades}")
